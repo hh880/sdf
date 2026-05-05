@@ -1,0 +1,10 @@
+^C:\USERS\34250\SDF\BUILD\CMAKEFILES\83733EAB74DAD97726AD7029A6DA6E69\GENERATE.STAMP.RULE
+setlocal
+E:\cmake-4.2.1-windows-x86_64\cmake-4.2.1-windows-x86_64\bin\cmake.exe -SC:/Users/34250/sdf -BC:/Users/34250/sdf/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/34250/sdf/build/ccss.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
